@@ -58,7 +58,8 @@ npm test
  
 | Data | Desafio | Status |
 |---|---|---|
-| 2025-01-01 | #255 Earth Day Cleanup Crew | ✅ |
+| 2026-04-22 | Earth Day Cleanup Crew | ✅ |
+| 2026-04-23 | Closest Time Direction | ✅ |
  
 > A tabela será atualizada conforme novos desafios forem resolvidos.
  
